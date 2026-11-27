@@ -24,7 +24,7 @@ Trang gồm 16 mục: tầm nhìn, nhận diện thương hiệu (3 hệ chữ C
 
 ## File trong repo
 
-- `index.html` — toàn bộ website trong một file tự chứa (ảnh đã nhúng sẵn, 15,7 MB)
+- `index.html` — toàn bộ website trong một file tự chứa (ảnh đã nhúng sẵn, 22,9 MB)
 - `README.md` — file này
 - `.nojekyll` — tắt Jekyll trên GitHub Pages để phục vụ file tĩnh nguyên vẹn
 
